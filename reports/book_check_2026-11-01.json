@@ -1,0 +1,12 @@
+{
+  "updates": 79438130,
+  "event_times": 3242441,
+  "crossed_event_times": 0,
+  "updates_skipped_before_first_snapshot": 0,
+  "seconds": 2.1,
+  "snapshot_checks": 20714,
+  "snapshot_top25_exact_match_pct": 100.0,
+  "snapshot_level1_exact_match_pct": 100.0,
+  "quotes_compared": 1439837,
+  "quotes_exact_match_pct": 100.0
+}
